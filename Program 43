@@ -1,0 +1,4 @@
+class Solution:
+    def findSum(self, n):
+        # Using formula to calculate sum from 1 to n
+        return n * (n + 1) // 2
